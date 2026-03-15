@@ -137,7 +137,7 @@
     "ts-jest": "^29.2.5",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.2",
-    "undici": "^6.21.0",
+    "undici": "^6.24.0",
     "unist-util-visit": "^5.0.0",
     "wcwidth": "^1.0.1",
     "yaml-loader": "^0.8.1"
